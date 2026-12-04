@@ -84,6 +84,8 @@ Then open the Kiro Crew dashboard, **trust** and **enable** "Dokiman Desk" (thir
    Put that key's issuer ID, `lycee-demo-soleil`, and a label containing DEMO.
 3. Sign a diploma, scan the QR with your phone: **Valid** on dokiman.amah.ai.
 
+**Full test steps for judges** (revoke from the desk, Unknown issuer with a generated key, the `.dokiman.json` file on the site, evidence hashing, languages), each with its expected result: [Demo test, part 2](https://github.com/bastien509/dokiman/blob/main/docs/DEMO-TEST.md#part-2-the-kiro-crew-app-dokiman-desk).
+
 The demo seeds are public on purpose, so anyone can try signing. A real school would press **Generate**, keep its key locked in the desk, and Dokiman would vet the school before adding its key to the registry.
 
 ## Measured results
